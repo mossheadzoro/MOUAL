@@ -5,12 +5,8 @@ node_modules/
 .next/
 out/
 
-# Environment variables (keep real secrets out of git)
-.env
-.env*.local
-.env.development
-.env.production
-!.env.example
+# Environment variables (keep all env files out of git)
+.env*
 
 # OS / misc
 .DS_Store
